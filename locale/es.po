@@ -65,3 +65,7 @@ msgstr "Cancelar"
 msgctxt "wizard_button:production.split,start,split:"
 msgid "Split"
 msgstr "Dividir"
+
+msgctxt "model:production.split.start,string:"
+msgid "Production Split Start"
+msgstr "Inicio de la división de la producción"
